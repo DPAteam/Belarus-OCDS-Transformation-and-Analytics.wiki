@@ -1,0 +1,1 @@
+## Technological solution and implementation
