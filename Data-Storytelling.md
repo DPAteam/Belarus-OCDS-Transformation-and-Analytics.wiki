@@ -19,6 +19,6 @@ _Figure 4 National Public Procurement Portal Observer Data Storytelling Methods 
 
 ![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Observer_figures/Belarus%20Observer_pg4.png)
 
-_Figure 5 National Public Procurement Portal Observer Data Storytelling- Country of origin of the purchases _
+_Figure 5 National Public Procurement Portal Observer Data Storytelling- Country of origin of the purchases_
 
 ![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Observer_figures/Belarus%20Observer_pg5.png)
