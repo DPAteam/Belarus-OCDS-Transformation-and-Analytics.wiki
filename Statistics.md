@@ -1,6 +1,3 @@
-_Figure 2 National Public Procurement Portal Observer Statistics._ 
-
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Observer_figures/Belarus%20Observer_pg2.png)
 
 | Dashboard title & figure number      | Statistics  | 
 | :---                             |:---                | 
@@ -13,3 +10,8 @@ _Figure 2 National Public Procurement Portal Observer Statistics._
 | Filter parameters | Years: 2018 2019 2020 and last 365 days  | 
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract)| 
 | Intended user  | civil society; business; government, procuring entities, suppliers, bidders | 
+
+_Figure 2 National Public Procurement Portal Observer Statistics._ 
+
+![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Observer_figures/Belarus%20Observer_pg2.png)
+
