@@ -13,6 +13,12 @@
 
 _Figure 3 National Public Procurement Portal Observer Data Storytelling - International participation_ 
 
-https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Observer_figures/Belarus%20Observer_pg%203.png
+![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Observer_figures/Belarus%20Observer_pg%203.png)
 
-_Figure 4 National Public Procurement Portal Observer Data Storytelling Methods of procurement and subject of procurement_ _
+_Figure 4 National Public Procurement Portal Observer Data Storytelling Methods of procurement and subject of procurement_
+
+![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Observer_figures/Belarus%20Observer_pg4.png)
+
+_Figure 5 National Public Procurement Portal Observer Data Storytelling- Country of origin of the purchases _
+
+![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Observer_figures/Belarus%20Observer_pg5.png)
