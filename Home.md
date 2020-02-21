@@ -1,4 +1,4 @@
-# Belarus: Public Procurement Reporting Module for the National eProcurement System/s. 
+# Belarus: Public Procurement Reporting Module for the National eProcurement System/s 
 <p> 
 
 | Project name                                   | Location       | Beneficiary   | Duration      |
