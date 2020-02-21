@@ -4,7 +4,7 @@
 
 *Observer* -  a public procurement reporting module with unrestricted access which provides statistics and dashboards on public procurement activities in Belarus.
 
-| Dashboard title & figure number      | Current Indicators   | 
+| Dashboard title | Current Indicators   | 
 | :---                             |:---                | 
 |Dashboard purpose/problem statement |Presents information about public procurement market for the last week (seven days)|
 | List graphs displayed       | 1) Analytics for 7 days; 2)	Average number of lots in a procedure; 3) Average number of unique subject matters in a procedure; 4) Contracts’ value; 5) Number of published contracts; 6) Contracts by competitiveness; 7) Largest purchases made; 8) Requests for clarification for the last 7 days; 9) TOP-5 subject-matters|
