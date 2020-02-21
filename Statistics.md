@@ -1,5 +1,5 @@
 
-| Dashboard title & figure number      | Statistics  | 
+| Dashboard title  | Statistics  | 
 | :---                             |:---                | 
 |Dashboard purpose/problem statement |Reflects the state of play of public procurement in Belarus in statistical terms during years of eProcurement system has operated|
 | List graphs displayed            | 1.	Number of published notices area graph; 2.Total number of contracts value (million BYN) area graph; 3. Average number of signed contracts for a supplier area graph; 4.Percentage of successfully concluded lots area graph; 5. Active contracting authorities bar and line graph; 6. Active suppliers and of contracting authority’s area graph; 7. Number of contracts by goods and services area graph; 8.	Share of lots for SMEs pie chart – bar chart; 9.	Value of SME contracts bar chart; 10. Suppliers by type of residency pie chart; 11. Regionality of contracting authorities pie chart; 12.	Contracts by competitiveness bar and pie; 13. Successfully completed procedures by type – area chart| 
