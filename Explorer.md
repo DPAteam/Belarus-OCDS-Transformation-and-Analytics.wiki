@@ -19,7 +19,7 @@ _Figure 1 Main dashboard_
 ![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Main%20procedure.png)
 ----
 
-| Dashboard title     | Explorer Procedure Stages | 
+| Dashboard title     | Procedure Stages | 
 | :---                             |:---                | 
 |Dashboard purpose/problem statement |Introduces procedure timeline, helps explore the different steps of electronically conducted procedures in Belarus and their efficiency |
 | List graphs displayed            | Procuring entities rating, tender holders distribution, dynamics, procurement methods, lot statuses, procurements rating | 
@@ -29,5 +29,5 @@ _Figure 1 Main dashboard_
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/)| 
 | Intended user  | professional users, policymakers, the government | 
 
-
+_Figure 2 Procedure Stages_
 
