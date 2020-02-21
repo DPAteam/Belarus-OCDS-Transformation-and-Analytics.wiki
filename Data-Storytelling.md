@@ -11,8 +11,8 @@
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract)| 
 | Intended user  | civil society; business; government, procuring entities, suppliers, bidders | 
 
-_Figure 3 National Public Procurement Portal Observer Data Storytelling International participation_ 
+_Figure 3 National Public Procurement Portal Observer Data Storytelling - International participation_ 
 
 https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Observer_figures/Belarus%20Observer_pg%203.png
 
-_Figure 4 National Public Procurement Portal Observer Data Storytelling Methods of procurement and subject of procurement_ 
+_Figure 4 National Public Procurement Portal Observer Data Storytelling Methods of procurement and subject of procurement_ _
