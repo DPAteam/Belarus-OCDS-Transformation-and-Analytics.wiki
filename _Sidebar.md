@@ -11,3 +11,6 @@
   - [Statistics](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Statistics)
   - [Data Storytelling](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Data-Storytelling)
 * [Explorer](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Explorer)
+  - [Initiation (Tender) stage](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Explorer)
+  - [Contract stage](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Contract-stage) 
+ 
