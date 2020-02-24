@@ -87,7 +87,7 @@ _Figure 6 Analytical report_
 
 | Dashboard title     | EEC report | 
 | :---                             |:---                | 
-|Eurasian Economic Commission (EEC) report dashboards provide information on public procurement that is required for ECC reports|
+|Dashboard purpose/problem statement | Eurasian Economic Commission (EEC) report dashboards provide information on public procurement that is required for ECC reports|
 | List graphs displayed            | None | 
 | List of KPIs are visualised    | [KPI Methodology](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20181230_Belarus_KPI_Methodology-%20PP%20Reporting%20Module_Explorer%20-En.pdf)| 
 | List of tables displayed               | Eurasian Economic Commission report  | 
