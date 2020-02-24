@@ -32,3 +32,4 @@ _Figure 1 Main dashboard_
 _Figure 2 Procedure Stages_
 
 ![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Procedure%20stage.png)
+
