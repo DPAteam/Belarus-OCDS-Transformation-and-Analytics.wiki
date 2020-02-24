@@ -43,7 +43,7 @@ The EBRD-developed vision to achieve these objectives contains two primary point
 ---
 
 * [GitHub repository](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics)
-* [Detailed case study]()
+* [Detailed case study](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/BELARUS_DETAILED_CASE%20STUDY_PP_MONITORING%20AND%20REPORTING%20MODULE%20FOR%20EPS.docx)
 
 
 
