@@ -67,6 +67,7 @@ _Figure 4 SME lots dashboard_
 ![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/SME.png)
 
 ---
+
 | Dashboard title     | Competition | 
 | :---                             |:---                | 
 |Dashboard purpose/problem statement |Presents information on the level of competition in open tender procedures. It helps understand the competitive selection process and draw conclusions about specific market structure. For instance, detailed information about bidders, such as timing and type of public procurement procedure they participated in. This dashboard also presents public contract distribution by the awarded supplier.|
@@ -154,12 +155,14 @@ _Figure 9 Market analysis dashboard based on OKRB (national catalogue)_
 | List of KPIs are visualised    |Number of lots, proposals number, average proposals with preference number per lot, share of winning proposals with preferences * [KPI Methodology](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20181230_Belarus_KPI_Methodology-%20PP%20Reporting%20Module_Explorer%20-En.pdf)| 
 | List of tables displayed               | None | 
 | Filter parameters | Date, NCRB (OKRB)| 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) with an additional field which provides information on preference | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) with an additional field which provides information on preference | 
 | Intended user  | professional users, policymakers, the government |
 
 _Figure 10 Margin of Preference_
 
 ![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Preferences.png)
+
+---
 
 | Dashboard title     |Marketplaces| 
 | :---                             |:---                | 
