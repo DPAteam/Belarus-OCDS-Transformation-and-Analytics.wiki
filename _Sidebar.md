@@ -1,6 +1,6 @@
 ***WiKi***
 
-**[Home](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki)
+**[Home](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki)**
 
 **Technological solution** 
 
