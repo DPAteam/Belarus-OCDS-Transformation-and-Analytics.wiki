@@ -32,4 +32,32 @@ _Figure 1 Main dashboard_
 _Figure 2 Procedure Stages_
 
 ![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Procedure%20stage.png)
+---
+| Dashboard title     | Company Type | 
+| :---                             |:---                | 
+|Dashboard purpose/problem statement |Presents information about size, structure and other characteristics of entities which operate on public procurement.|
+| List graphs displayed            | Organisation number by organisation types, organisation number by tender industries, organisation number by organisation statuses, dynamics, parent organisation rating, finance sources.  | 
+| List of KPIs are visualised    | Number of organisations, number of offshoots, number of budget-financed organisations. * [KPI Methodology](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20181230_Belarus_KPI_Methodology-%20PP%20Reporting%20Module_Explorer%20-En.pdf)| 
+| List of tables displayed               | None | 
+| Filter parameters | Procuring entity, bidders, winners, micro, mini, medium, financed by budget, non-financed by budget, date| 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) | 
+| Intended user  | professional users, policymakers, the government |
 
+_Figure 3 Company Type_
+
+![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Type%20of%20organizations.png)
+
+----
+| Dashboard title     | SME lots dashboard | 
+| :---                             |:---                | 
+|Dashboard purpose/problem statement |Provides information about SMEs activities in public sector and enables the selection of a company registered on the electronic public procurement system/s to examine different dimensions|
+| List graphs displayed            | Procuring entities rating,  procurement methods, procedures rating, lot statuses, subjects of procurement rating | 
+| List of KPIs are visualised    | Number of lots for SMEs, share of lots for SMEs * [KPI Methodology](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20181230_Belarus_KPI_Methodology-%20PP%20Reporting%20Module_Explorer%20-En.pdf)| 
+| List of tables displayed               | None | 
+| Filter parameters | Date| 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) | 
+| Intended user  | professional users, policymakers, the government |
+
+_Figure 3 SME lots dashboard_
+
+![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/SME.png)
