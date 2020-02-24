@@ -3,8 +3,7 @@
 
 | Dashboard title     | Buyer Profile   | 
 | :---                             |:---                | 
-|Dashboard purpose/problem statement | 
-|Provides detailed information about contracting authorities in the public sector and enables the selection of a specific contracting authority registered on the electronic public procurement system/s to examine different dimensions of their public procedures and awarded contracts |
+|Dashboard purpose/problem statement | Provides detailed information about contracting authorities in the public sector and enables the selection of a specific contracting authority registered on the electronic public procurement system/s to examine different dimensions of their public procedures and awarded contracts |
 | List graphs displayed            | Suppliers, procurement methods, contracts GSW, contract statuses, subject of procurement ratings   | 
 | List of KPIs are visualised    | None| 
 | List of tables displayed               | Variables | 
@@ -20,8 +19,7 @@ _Figure 1 Buyer Profile_
 
 | Dashboard title     | Geography of Buyer | 
 | :---                             |:---                | 
-|Dashboard purpose/problem statement |
-|Geographical location of contracting authorities in public procurement |
+|Dashboard purpose/problem statement |Geographical location of contracting authorities in public procurement |
 | List graphs displayed            | Map, BY regions rating, buyers regionality  | 
 | List of KPIs are visualised    | Number of contracts, contracts position value, number of buyers, share of suppliers form capital| 
 | List of tables displayed               | None | 
