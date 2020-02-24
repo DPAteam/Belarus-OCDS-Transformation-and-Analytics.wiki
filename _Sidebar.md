@@ -14,4 +14,6 @@
   - [Planning stage](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Planning)
   - [Tender stage](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Explorer)
   - [Contract stage](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Contract-stage) 
+  - [Parties](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Parties)
+
  
