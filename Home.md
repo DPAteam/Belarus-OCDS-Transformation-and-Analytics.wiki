@@ -39,9 +39,12 @@ The EBRD-developed vision to achieve these objectives contains two primary point
 * Implementation of an open contracting data standard (OCDS) transformation on existing eProcurement data;
 * Deployment of an OCDS-based set of business intelligence and reporting tools to enable analysis of public procurement data, and ensure transparency towards citizens and businesses.
 
+## Additional Information
+---
 
+* [GitHub repository](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics)
+* [Detailed case study]()
 
- 
 
 
 
