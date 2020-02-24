@@ -5,7 +5,7 @@
 | :---                             |:---                | 
 |Dashboard purpose/problem statement |Identifies procurement procedures, plans with poor quality information provided by contracting authorities during public procurement procedures. This information helps identify problems at contracting authority level assist contracting authorities to overcome data quality issues that are negatively influencing reporting and monitoring of public procurement|
 | List graphs displayed            | Issue type, dynamics | 
-| List of KPIs are visualised    | Number of problematic procedures/plans/ contracts | 
+| List of KPIs are visualised    | Number of problematic procedures/plans/ contracts *  [KPI Methodology](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20181230_Belarus_KPI_Methodology-%20PP%20Reporting%20Module_Explorer%20-En.pdf)| 
 | List of tables displayed               | Issue type  | 
 | Filter parameters | Date  | 
 | OCDS data required to produce the dashboard   | None| 
@@ -21,7 +21,7 @@ _Figure 1 Data quality dashboard_
 | :---                             |:---                | 
 |Dashboard purpose/problem statement |Identifies procurement procedures, plans with poor quality information provided by contracting authorities during public procurement procedures. This information helps identify problems at contracting authority level assist contracting authorities to overcome data quality issues that are negatively influencing reporting and monitoring of public procurement|
 | List graphs displayed            | None| 
-| List of KPIs are visualised    | Number of problematic procedures/plans/ contracts | 
+| List of KPIs are visualised    | Number of problematic procedures/plans/ contracts *  [KPI Methodology](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20181230_Belarus_KPI_Methodology-%20PP%20Reporting%20Module_Explorer%20-En.pdf)| 
 | List of tables displayed             | Issue type  | 
 | Filter parameters | Issue type, Year   | 
 | OCDS data required to produce the dashboard   | None| 
@@ -32,6 +32,7 @@ _Figure 2 Data quality tabs_
 ![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Problematic%20tenders.png)
 
 ----
+
 | Dashboard title     | Report builder and selection dashboard  | 
 | :---                             |:---                | 
 |Dashboard purpose/problem statement |Enable users to customise dashboards by selecting different measures and dimensions to formulate tailor-made report query into the public procurement records|
@@ -54,7 +55,7 @@ _Figure 4 Selection dashboard_
 
 | Dashboard title     | Obligatory reports for national enforcement agencies  | 
 | :---                             |:---                | 
-|Obligatory reports for national enforcement agencies provide information on public procurement that is required for this establishment|
+|Dashboard purpose/problem statement |Obligatory reports for national enforcement agencies provide information on public procurement that is required for this establishment|
 | List graphs displayed            | None | 
 | List of KPIs are visualised    | None | 
 | List of tables displayed               | Report for national enforcement agencies | 
@@ -66,9 +67,11 @@ _Figure 5 Obligatory reports for national enforcement agencies_
 
 ![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Law%20enforcement%20agiencies.png)
 
+----
+
 | Dashboard title     | Analytical report | 
 | :---                             |:---                | 
-|Report prepared for the Ministry of Antimonopoly Regulation and Trade (MART) and presents information about conducted procedures.|
+|Dashboard purpose/problem statement |Report prepared for the Ministry of Antimonopoly Regulation and Trade (MART) and presents information about conducted procedures.|
 | List graphs displayed            | None | 
 | List of KPIs are visualised    | None | 
 | List of tables displayed               | Report for MART | 
@@ -86,7 +89,7 @@ _Figure 6 Analytical report_
 | :---                             |:---                | 
 |Eurasian Economic Commission (EEC) report dashboards provide information on public procurement that is required for ECC reports|
 | List graphs displayed            | None | 
-| List of KPIs are visualised    | [KPI Methodology]()| 
+| List of KPIs are visualised    | [KPI Methodology](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20181230_Belarus_KPI_Methodology-%20PP%20Reporting%20Module_Explorer%20-En.pdf)| 
 | List of tables displayed               | Eurasian Economic Commission report  | 
 | Filter parameters | Year, quater  | 
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) | 
