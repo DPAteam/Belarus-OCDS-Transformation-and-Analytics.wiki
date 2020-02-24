@@ -2,7 +2,7 @@
 
 **[Home](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki)**
 
-**Technological solution(https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Technological-solution)** 
+**[Technological solution](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Technological-solution)** 
 
 * [Implementation](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Technological-solution)
 
