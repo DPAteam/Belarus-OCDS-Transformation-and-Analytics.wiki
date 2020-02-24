@@ -78,7 +78,9 @@ _Figure 4 SME lots dashboard_
 | Intended user  | professional users, policymakers, the government |
 
 _Figure 5 Competion_
+
 ![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Competition.png)
+
 ----
 
 | Dashboard title     | Non-competitive procedures, Single source procedures | 
