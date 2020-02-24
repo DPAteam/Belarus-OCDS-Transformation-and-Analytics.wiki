@@ -8,10 +8,16 @@
 | List of KPIs are visualised    | Number of contracts, contracts position value (BYN), average number of contracts per buyer, number of buyers, number of suppliers * [KPI Methodology](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20181230_Belarus_KPI_Methodology-%20PP%20Reporting%20Module_Explorer%20-En.pdf)| 
 | List of tables displayed               | None | 
 | Filter parameters | Date, competitive methods, non-competitive methods| 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) | 
+| OCDS data required to produce the dashboard              |  * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
 | Intended user  | professional users, policymakers, the government |
 
-_Figure 1 Company Type_
+_Figure 1 Contracts main dashboard part 1_
+
+![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Contrp1.png)
+
+_Figure 2 Contracts main dashboard part 2_
+
+![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Contrp2.png)
 
 ---
 | Dashboard title     | Country of Origin | 
@@ -24,18 +30,6 @@ _Figure 1 Company Type_
 | OCDS data required to produce the dashboard              | * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) with an additional field which defines the origin of purchase | 
 | Intended user  | professional users, policymakers, the government |
 
-_Figure 1 contracts main dashboard_
+_Figure 3 Country of Origin_
 
 ![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Geography.png)
----
-| Dashboard title     | Company Type | 
-| :---                             |:---                | 
-|Dashboard purpose/problem statement |Presents information about size, structure and other characteristics of entities which operate on public procurement.|
-| List graphs displayed            | Organisation number by organisation types, organisation number by tender industries, organisation number by organisation statuses, dynamics, parent organisation rating, finance sources.  | 
-| List of KPIs are visualised    | Number of organisations, number of offshoots, number of budget-financed organisations. * [KPI Methodology](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20181230_Belarus_KPI_Methodology-%20PP%20Reporting%20Module_Explorer%20-En.pdf)| 
-| List of tables displayed               | None | 
-| Filter parameters | Procuring entity, bidders, winners, micro, mini, medium, financed by budget, non-financed by budget, date| 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) | 
-| Intended user  | professional users, policymakers, the government |
-
-_Figure 1 Company Type_
