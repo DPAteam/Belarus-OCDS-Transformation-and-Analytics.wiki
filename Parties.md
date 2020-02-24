@@ -31,6 +31,8 @@ _Figure 2 Geography of Buyer_
 
 ![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/geography%20buyer.png)
 
+---
+
 | Dashboard title     | Bidder Profile   | 
 | :---                             |:---                | 
 |Dashboard purpose/problem statement | Presents information about bidders participating in public procurement procedures. It enables the selection of a specific bidder from registered suppliers’ list and reviewing all procedures they participated in |
